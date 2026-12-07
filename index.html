@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subadiya Estates | Premium Residential & Commercial Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Subadiya<span>Estates</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary">Schedule Visit</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge">RERA Verified Luxury & Commercial Advisory</span>
+      <h1>Find Your Signature Address With Subadiya Estates</h1>
+      <p>Curated luxury villas, high-yield commercial spaces, and prime residential plots across India's fastest-growing corridors.</p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="properties.html" class="btn btn-primary">Explore All Properties</a>
+        <a href="contact.html" class="btn btn-dark" style="border:1px solid #475569;">Talk to an Advisor</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <form class="search-box" id="homeSearchForm">
+      <select id="homeCity">
+        <option value="">All Cities</option>
+        <option value="Gurugram">Gurugram</option>
+        <option value="Noida">Noida</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Bengaluru">Bengaluru</option>
+        <option value="Pune">Pune</option>
+        <option value="Jaipur">Jaipur</option>
+      </select>
+      <select id="homeCategory">
+        <option value="">All Property Types</option>
+        <option value="Villa">Luxury Villa</option>
+        <option value="Apartment">Apartment</option>
+        <option value="Commercial">Commercial</option>
+        <option value="Plot">Residential Plot</option>
+      </select>
+      <input type="text" placeholder="Budget Range (e.g. ₹1Cr - ₹5Cr)" readonly style="background:#f8fafc;">
+      <button type="submit" class="btn btn-primary">Search Listings</button>
+    </form>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Exclusive Listings</h2>
+        <p>Handpicked properties verified for clear title, prime connectivity, and long-term appreciation.</p>
+      </div>
+      <div class="property-grid" id="featuredGrid"></div>
+      <div style="text-align:center; margin-top:40px;">
+        <a href="properties.html" class="btn btn-dark">View Full Property Catalog →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px;">
+    <div class="container">
+      <div class="emi-wrapper">
+        <div>
+          <span style="color:#fbbf24; font-weight:700; font-size:0.85rem;">SMART FINANCE TOOL</span>
+          <h2 style="font-size:1.9rem; margin:8px 0 14px;">Home Loan EMI Calculator</h2>
+          <p style="color:#cbd5e1; margin-bottom:24px;">Estimate your monthly home loan installment instantly before booking your site visit.</p>
+          <div class="emi-inputs">
+            <div class="input-group">
+              <label>Loan Amount (₹)</label>
+              <input type="number" id="loanAmount" value="7500000">
+            </div>
+            <div class="input-group">
+              <label>Interest Rate (% p.a.)</label>
+              <input type="number" step="0.1" id="interestRate" value="8.5">
+            </div>
+            <div class="input-group">
+              <label>Tenure (Years)</label>
+              <input type="number" id="loanTenure" value="20">
+            </div>
+          </div>
+        </div>
+        <div class="emi-result">
+          <h3>Estimated Monthly EMI</h3>
+          <div class="emi-amount" id="emiDisplay">₹65,087 / mo</div>
+          <p style="font-size:0.85rem; color:#94a3b8; margin-bottom:20px;">Partnered with SBI, HDFC & ICICI Home Loans for zero-hassle sanction.</p>
+          <a href="contact.html" class="btn btn-primary" style="width:100%;">Check Loan Eligibility</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="color:#fff; margin-bottom:14px;">Subadiya<span>Estates</span></a>
+        <p>Trusted real estate consultancy specializing in residential townships, luxury villas, and Grade-A commercial investments.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About Subadiya Estates</a></li>
+          <li><a href="contact.html">Contact & Site Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Corporate Desk</h4>
+        <ul class="footer-links">
+          <li>📍 Tower B, Sector 62, Golf Course Ext. Road</li>
+          <li>📞 +91 98110 45290</li>
+          <li>✉️ info@subadiya-estates.heoo.in</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Subadiya Estates. All Rights Reserved.</div>
+  </footer>
+
+  <div class="modal" id="propertyModal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
